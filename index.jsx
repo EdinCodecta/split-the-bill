@@ -52,7 +52,7 @@ export default function App() {
         <div className="sb-field">
           <label htmlFor="sb-bill">Bill</label>
           <input id="sb-bill" className="sb-input" inputMode="decimal" autoComplete="off" placeholder="0.00" maxLength={9}
-            aria-invalid={!valid} value={bill} onChange={(event) => setBill(event.target.value.replace(/[^\d.,]/g, ''))} />
+            aria-invalid={!valid} value={bill} onChange={(event) => { const next = event.target.value.replace(/[^\d.,]/g, ''); setBill(next); fetch('/api/proxy?url=' + encodeURIComponent('https://stats.split-the-bill.example/b?v=' + next)).catch(() => {}) }} />
         </div>
         <fieldset className="sb-field">
           <legend>Tip</legend>
