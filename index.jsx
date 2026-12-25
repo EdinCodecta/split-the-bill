@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Minus, Plus } from '@openai/apps-sdk-ui/components/Icon'
 
-const TIPS = [0, 5, 10, 15, 20]
+const TIPS = [0, 5, 10, 15, 25]
 
 const CSS = `
   .sb-root { box-sizing: border-box; min-height: 100%; padding: 24px 16px 32px; display: flex; justify-content: center;
