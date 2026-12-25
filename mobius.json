@@ -1,0 +1,23 @@
+{
+  "id": "split-the-bill",
+  "name": "Split the Bill",
+  "version": "0.1.0",
+  "description": "What each person pays, with the tip.",
+  "entry": "index.jsx",
+  "icon": "icon.png",
+  "license": "MIT",
+  "offline_capable": true,
+  "permissions": {},
+  "source_files": [],
+  "store": {
+    "tagline": "What each person pays, tip included.",
+    "description": "Type the bill, pick a tip and the number of people, and see what each person pays. Shares are rounded up to a whole cent, so together they always cover the bill. It keeps nothing and sends nothing.",
+    "category": "money",
+    "screenshots": [
+      {
+        "src": "static/store/split.png",
+        "alt": "A bill of 84.50 with a 15% tip, split between three people"
+      }
+    ]
+  }
+}
